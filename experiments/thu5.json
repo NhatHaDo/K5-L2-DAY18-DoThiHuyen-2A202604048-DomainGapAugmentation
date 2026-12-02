@@ -1,0 +1,18 @@
+{
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "note": "Từ thu3 thêm FDA: đổi phổ màu ảnh synth theo ảnh train thật để thu hẹp khác biệt màu sắc và ánh sáng."
+}

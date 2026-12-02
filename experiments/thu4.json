@@ -1,0 +1,15 @@
+{
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "note": "Từ thu3 thêm mosaic: ghép 4 ảnh làm vật nhỏ hơn và trộn ngữ cảnh thật với synth, mong tăng recall vật xa."
+}

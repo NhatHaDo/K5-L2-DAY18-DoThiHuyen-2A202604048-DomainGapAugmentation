@@ -1,0 +1,16 @@
+{
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "note": "Từ thu3 thêm jitter độ bão hòa và độ sáng để model bớt phụ thuộc màu phẳng của ảnh synth."
+}

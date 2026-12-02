@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "note": "Từ thu2 thêm lật ngang 0.5: xe và người hai bên đường đối xứng nên tăng đa dạng mà không sai nhãn."
+}
